@@ -172,3 +172,7 @@ DELETE /team/{team_id}/callback/{callback_name}   # known gap: team callback res
 GET /access_group/{access_group}/budget           # known gap: budget attributes on litellm_access_group
 PUT /access_group/{access_group}/budget           # known gap: budget attributes on litellm_access_group
 DELETE /access_group/{access_group}/budget        # known gap: budget attributes on litellm_access_group
+GET /team/{team_id}/ai_tool_budgets                     # known gap: upstream ai_tool_budgets endpoints
+GET /team/{team_id}/member/{user_id}/ai_tool_budgets    # known gap: upstream ai_tool_budgets endpoints
+PUT /team/{team_id}/ai_tool_budgets                     # known gap: upstream ai_tool_budgets endpoints
+PUT /team/{team_id}/member/{user_id}/ai_tool_budgets    # known gap: upstream ai_tool_budgets endpoints
