@@ -158,3 +158,4 @@ coverage-rust.xml
 .code-review-graph/
 graphify-out/
 *.log
+litellm-rust/target/
