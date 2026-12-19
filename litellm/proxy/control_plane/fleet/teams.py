@@ -90,7 +90,8 @@ class TeamKind:
         return pinned_destination(registry, target)
 
     async def read(self, client: DataplaneClient, dataplane: Dataplane, target: MappedTeam) -> BudgetChanges | Failure:
-        assert target.desired is not None
+        if not (target.desired is not None):
+            raise RuntimeError("Assertion failed")
         return await differences(client, dataplane, target.team_id, target.desired)
 
     def compare(self, target: MappedTeam, observed: BudgetChanges) -> BudgetChanges | None:

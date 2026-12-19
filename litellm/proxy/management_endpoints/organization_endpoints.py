@@ -1743,7 +1743,8 @@ async def organization_member_delete(
 async def _member_delete_user_id(data: OrganizationMemberDeleteRequest, prisma_client: PrismaClient) -> str:
     if data.user_id is not None:
         return data.user_id
-    assert data.user_email is not None, "MemberDeleteRequest.check_user_info requires user_id or user_email"
+    if not (data.user_email is not None, "MemberDeleteRequest.check_user_info requires user_id or user_email"):
+        raise RuntimeError("Assertion failed")
     return (await find_member_if_email(data.user_email, prisma_client)).user_id
 
 
