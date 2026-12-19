@@ -56,7 +56,7 @@ async fn connect(
 }
 
 /// Greets, echoes every message, and closes with 4000 when told to "bye".
-#[expect(
+#[allow(
     clippy::result_large_err,
     reason = "tungstenite's handshake callback returns ErrorResponse"
 )]
