@@ -200,3 +200,13 @@ reason = "orjson 3.13.0 has no upstream patched version available yet in PyPI (o
 id = "PYSEC-2026-4406"
 ignoreUntil = 2027-01-15
 reason = "orjson 3.13.0 has no upstream patched version available yet in PyPI (osv-scan reports fixed=--); remove once a patched orjson release is published."
+
+[[IgnoredVulns]]
+id = "GHSA-rfgr-cjwv-66j6"
+ignoreUntil = 2027-01-15
+reason = "Dev-only dependency (semver in litellm-dashboard and vscode-extension package-lock.json); not shipped in the Python proxy runtime. Follow up in a dedicated npm lockfile bump PR after upstream sync."
+
+[[IgnoredVulns]]
+id = "GHSA-p4f5-76q4-ffq7"
+ignoreUntil = 2027-01-15
+reason = "Dev-only dependency (vite in litellm-dashboard and vscode-extension package-lock.json); not shipped in the Python proxy runtime. Follow up in a dedicated npm lockfile bump PR after upstream sync."
