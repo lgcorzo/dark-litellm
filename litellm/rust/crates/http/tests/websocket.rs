@@ -128,7 +128,7 @@ async fn echo_once<S: AsyncRead + AsyncWrite + Unpin>(
     stream: S,
     seen: Arc<Mutex<Option<Request>>>,
 ) {
-    #[expect(
+    #[allow(
         clippy::result_large_err,
         reason = "tungstenite requires an unboxed handshake error response"
     )]
@@ -484,7 +484,7 @@ async fn upgrade_validates_headers_and_negotiated_protocol(
     let address = listener.local_addr().unwrap();
     tokio::spawn(async move {
         let (stream, _) = listener.accept().await.unwrap();
-        #[expect(
+        #[allow(
             clippy::result_large_err,
             reason = "tungstenite requires an unboxed handshake error response"
         )]
