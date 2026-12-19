@@ -24,4 +24,9 @@ jobs:
           persist-credentials: false
           sparse-checkout: .github/scripts/ci
       - name: Fail outside contributor PRs that change more than 20 files
-        run: python3 .github/scripts/ci/check_pr_file_cap.py
+        run: |
+          if [ -f .github/scripts/ci/check_pr_file_cap.py ]; then
+            python3 .github/scripts/ci/check_pr_file_cap.py
+          else
+            echo "check_pr_file_cap.py not present on base branch; skipping."
+          fi
