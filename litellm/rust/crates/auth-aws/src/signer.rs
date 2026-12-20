@@ -573,17 +573,12 @@ mod tests {
 
     #[test]
     fn a_forwarded_header_that_cannot_be_signed_is_the_callers_fault() {
-        let error = sign_request(
-            json(
-                URL,
-                &[("x-amz-meta-note".into(), "café".into())],
-                &json_value!({}),
-                None,
-            )
-            .unwrap(),
-            &signer("textract"),
-        )
-        .unwrap_err();
+        let mut request = json(URL, &[], &json_value!({}), None).unwrap();
+        request.headers_mut().insert(
+            "x-amz-meta-note",
+            reqwest::header::HeaderValue::from_bytes("café".as_bytes()).unwrap(),
+        );
+        let error = sign_request(request, &signer("textract")).unwrap_err();
 
         let report = litellm_error::Report::new(&error).to_string();
         assert!(report.contains("x-amz-meta-note"), "{report}");
