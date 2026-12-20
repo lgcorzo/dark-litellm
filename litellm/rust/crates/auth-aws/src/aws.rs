@@ -2172,7 +2172,7 @@ mod tests {
     #[test]
     fn a_header_value_outside_visible_ascii_is_named_instead_of_signed() {
         let (url, body, mut headers) = parity_inputs();
-        headers.insert("x-amz-meta-note", HeaderValue::from_str("café").unwrap());
+        headers.insert("x-amz-meta-note", HeaderValue::from_bytes("café".as_bytes()).unwrap());
         let credentials = Credentials::new("AKIDEXAMPLE", "secret", None, None, "test");
 
         let error = sign_headers(
