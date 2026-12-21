@@ -206,7 +206,3 @@ id = "GHSA-rfgr-cjwv-66j6"
 ignoreUntil = 2027-01-15
 reason = "Dev-only dependency (semver in litellm-dashboard and vscode-extension package-lock.json); not shipped in the Python proxy runtime. Follow up in a dedicated npm lockfile bump PR after upstream sync."
 
-[[IgnoredVulns]]
-id = "GHSA-p4f5-76q4-ffq7"
-ignoreUntil = 2027-01-15
-reason = "Dev-only dependency (vite in litellm-dashboard and vscode-extension package-lock.json); not shipped in the Python proxy runtime. Follow up in a dedicated npm lockfile bump PR after upstream sync."
