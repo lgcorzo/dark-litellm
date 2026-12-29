@@ -58,7 +58,7 @@ jobs:
               3.11
               3.12
               3.13
-            core-versions: "3.10 3.11 3.12 3.13"
+            core-versions: "3.11 3.12 3.13"
             all-extras-versions: "3.12 3.13"
             uv-cache-suffix: smoke-core-checks
           - name: py3.14
