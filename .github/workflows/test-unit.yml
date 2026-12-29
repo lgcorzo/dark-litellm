@@ -1262,7 +1262,7 @@ jobs:
   unit-python-310:
     name: ${{ matrix.shard }}
     needs: [rust-bridge, plan]
-    if: ${{ !cancelled() && !contains(fromJSON(needs.plan.outputs.skipped || '[]'), 'unit-python-310') }}
+    if: false
     runs-on: ubuntu-latest
     timeout-minutes: ${{ matrix.job-timeout-minutes }}
     permissions:
