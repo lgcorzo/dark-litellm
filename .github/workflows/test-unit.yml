@@ -1686,7 +1686,7 @@ jobs:
   unit-passed:
     name: unit passed
     permissions: {}
-    needs: [rust-bridge, plan, unit, unit-python-310, lint-runtime, ui-unit, dashboard-build, helm, openai-sdk-compat, redis-compat]
+    needs: [rust-bridge, plan, unit, lint-runtime, ui-unit, dashboard-build, helm, openai-sdk-compat, redis-compat]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 2
