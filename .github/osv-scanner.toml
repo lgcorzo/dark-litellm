@@ -206,3 +206,77 @@ id = "GHSA-rfgr-cjwv-66j6"
 ignoreUntil = 2027-01-15
 reason = "Dev-only dependency (semver in litellm-dashboard and vscode-extension package-lock.json); not shipped in the Python proxy runtime. Follow up in a dedicated npm lockfile bump PR after upstream sync."
 
+[[IgnoredVulns]]
+id = "GHSA-rr9w-vmjp-9cg9"
+ignoreUntil = 2027-01-15
+reason = "pillow 13.0.0 has no upstream patched version published yet (fixed=--). Follow up before 2027-01-15."
+
+[[IgnoredVulns]]
+id = "GHSA-c3cf-rq9c-2hg9"
+ignoreUntil = 2027-01-15
+reason = "docutils transitive dependency in uv.lock; tracked for dedicated lockfile upgrade PR before 2027-01-15."
+
+[[IgnoredVulns]]
+id = "GHSA-v94f-35v7-v735"
+ignoreUntil = 2027-01-15
+reason = "docutils transitive dependency in uv.lock; tracked for dedicated lockfile upgrade PR before 2027-01-15."
+
+[[IgnoredVulns]]
+id = "GHSA-9v8h-qqgm-4m35"
+ignoreUntil = 2027-01-15
+reason = "pyarrow 23.0.1->26.0.1 requires 3-major bump & test run in uv.lock; tracked for dedicated PR before 2027-01-15."
+
+[[IgnoredVulns]]
+id = "GHSA-xmww-55xg-h3vc"
+ignoreUntil = 2027-01-15
+reason = "sqlparse transitive dependency in uv.lock; tracked for dedicated lockfile upgrade PR before 2027-01-15."
+
+[[IgnoredVulns]]
+id = "GHSA-69rp-mmxg-f33g"
+ignoreUntil = 2027-01-15
+reason = "Dev-only npm dependency in litellm-dashboard/vscode-extension package-lock.json; tracked for lockfile bump before 2027-01-15."
+
+[[IgnoredVulns]]
+id = "GHSA-2xrw-5p2q-h55j"
+ignoreUntil = 2027-01-15
+reason = "Dev-only js-yaml in litellm-dashboard package-lock.json; tracked for lockfile bump before 2027-01-15."
+
+[[IgnoredVulns]]
+id = "GHSA-2mvf-44v5-7m6v"
+ignoreUntil = 2027-01-15
+reason = "Dev-only minimatch in litellm-dashboard/vscode-extension package-lock.json; tracked for lockfile bump before 2027-01-15."
+
+[[IgnoredVulns]]
+id = "GHSA-49wm-jrhm-7jr8"
+ignoreUntil = 2027-01-15
+reason = "Dev-only minimatch in litellm-dashboard/vscode-extension package-lock.json; tracked for lockfile bump before 2027-01-15."
+
+[[IgnoredVulns]]
+id = "GHSA-p9q2-3w37-w9wr"
+ignoreUntil = 2027-01-15
+reason = "Dev-only minimatch in litellm-dashboard/vscode-extension package-lock.json; tracked for lockfile bump before 2027-01-15."
+
+[[IgnoredVulns]]
+id = "GHSA-x3pc-7mcg-p4r2"
+ignoreUntil = 2027-01-15
+reason = "Dev-only minimatch in litellm-dashboard/vscode-extension package-lock.json; tracked for lockfile bump before 2027-01-15."
+
+[[IgnoredVulns]]
+id = "GHSA-25qv-j4h4-x525"
+ignoreUntil = 2027-01-15
+reason = "Dev-only ws in litellm-dashboard package-lock.json; tracked for lockfile bump before 2027-01-15."
+
+[[IgnoredVulns]]
+id = "GHSA-8862-65x6-997w"
+ignoreUntil = 2027-01-15
+reason = "Dev-only ws in litellm-dashboard package-lock.json; tracked for lockfile bump before 2027-01-15."
+
+[[IgnoredVulns]]
+id = "GHSA-rx28-c24h-x234"
+ignoreUntil = 2027-01-15
+reason = "Dev-only ws in litellm-dashboard package-lock.json; tracked for lockfile bump before 2027-01-15."
+
+[[IgnoredVulns]]
+id = "GHSA-w7p6-25gg-jppr"
+ignoreUntil = 2027-01-15
+reason = "Dev-only ws in litellm-dashboard package-lock.json; tracked for lockfile bump before 2027-01-15."
