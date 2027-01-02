@@ -85,7 +85,9 @@
     "vitest": "^4.1.12"
   },
   "overrides": {
-    "minimatch": "11.0.10",
+    "minimatch": "11.0.31",
+    "@isaacs/nonrecursive-glob-match": "1.1.14",
+    "semver": "7.8.6",
     "vite": "^8.3.7",
     "parse5": "^8.1.1"
   }
