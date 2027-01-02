@@ -1262,7 +1262,7 @@ jobs:
   unit-python-310:
     name: ${{ matrix.shard }}
     needs: [rust-bridge, plan]
-    if: false
+    if: ${{ !cancelled() && !contains(fromJSON(needs.plan.outputs.skipped || '[]'), 'unit-python-310') }}
     runs-on: ubuntu-latest
     timeout-minutes: ${{ matrix.job-timeout-minutes }}
     permissions:
@@ -1281,7 +1281,7 @@ jobs:
               tests/unit/proxy/db/test_prisma_planned_engine_restart.py
               tests/unit/integrations/custom_logger_v2/test_dispatcher.py
               tests/unit/proxy/common_utils/test_rerank_shortlist.py
-            python-version: "3.10"
+            python-version: "3.11"
             prisma-version: "0.15.0"
             workers: 0
             reruns: 0
@@ -1686,7 +1686,7 @@ jobs:
   unit-passed:
     name: unit passed
     permissions: {}
-    needs: [rust-bridge, plan, unit, lint-runtime, ui-unit, dashboard-build, helm, openai-sdk-compat, redis-compat]
+    needs: [rust-bridge, plan, unit, unit-python-310, lint-runtime, ui-unit, dashboard-build, helm, openai-sdk-compat, redis-compat]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 2
